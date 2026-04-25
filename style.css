@@ -1,8 +1,58 @@
-html, body {
-  margin: 0;
-  padding: 0;
+:root{
+  --bg: #f6f8fb;
+  --ui: rgba(255,255,255,0.7);
+  --muted: #7b8894;
 }
 
-canvas {
-  display: block;
+html,body{
+  height:100%;
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--bg), #ffffff);
+  -webkit-font-smoothing:antialiased;
 }
+
+#canvas-container{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  touch-action: none;
+}
+
+#ui{
+  position:fixed;
+  left:12px;
+  top:12px;
+  z-index:30;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+#enableMotion{
+  background:var(--ui);
+  border:1px solid rgba(0,0,0,0.06);
+  padding:8px 12px;
+  border-radius:10px;
+  font-weight:600;
+  color:#0b1320;
+}
+
+#hint{
+  font-size:13px;
+  color:var(--muted);
+  background:rgba(255,255,255,0.6);
+  padding:8px 10px;
+  border-radius:8px;
+  max-width:220px;
+}
+
+/* Mobile-first sizing */
+canvas{display:block;}
+
+@media(min-width:700px){
+  #canvas-container{padding:40px}
+}
+

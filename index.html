@@ -1,21 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Sketch</title>
-
-    <link rel="stylesheet" type="text/css" href="style.css">
-
-    <script src="libraries/p5.min.js"></script>
-    <script src="libraries/p5.sound.min.js"></script>
-    <script src="libraries/matter.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Tilt & Shake — 3D Spheres in a Frosted Cube</title>
+    <link rel="stylesheet" href="style.css">
   </head>
-
   <body>
-    <script src="brush.js"></script>
-    <script src="obstacle.js"></script>
-    <script src="sketch.js"></script>
+    <div id="ui">
+      <button id="enableMotion">Enable motion controls</button>
+      <div id="hint">Tilt or shake your phone to move the balls</div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <!-- Module script imports Three.js and cannon-es from CDN -->
+    <script type="module" src="main.js"></script>
   </body>
 </html>
